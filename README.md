@@ -256,7 +256,7 @@ Streamlit app's "About" page) for a full table mapping this project's
 components to common AI/ML Engineer / Deep Learning Intern / Data Scientist
 job requirements.
 
-## Future improvements
+## FUTURE IMPROVEMENTS 
 
 See [`docs/future_work.md`](docs/future_work.md) — includes plans for
 real patient-matched multimodal data (e.g. TCGA), whole-slide-image
