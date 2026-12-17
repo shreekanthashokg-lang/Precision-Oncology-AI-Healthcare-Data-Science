@@ -249,7 +249,7 @@ precision-oncology-ai/
 └── docs/                       # architecture.md, future_work.md, deployment.md
 ```
 
-## Skills demonstrated
+## SKILLS DEMONSTRATED
 
 See [`app/pages/5_About.py`](app/pages/5_About.py) (rendered in the
 Streamlit app's "About" page) for a full table mapping this project's
