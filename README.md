@@ -265,8 +265,7 @@ tiling with MIL, Transformer pretraining, and productionization
 
 ## CITATION / INSPIRATION
 
-This project is inspired by concepts from, and intended as an educational
-implementation referencing:
+THIS PROJECT IS INSPIRED BY CONCEPTS FROM, AND INTENDED AS AN EDUCATIONAL IMPLEMENTATION REFERENCING: 
 
 - **DeepVariant** (Google) — deep learning for variant calling
 - **DeepSEA** — sequence-based prediction of chromatin effects
